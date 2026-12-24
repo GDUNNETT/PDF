@@ -1,0 +1,15 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "money left in this month's budget, spent against the goal, each category against its limit, a clear alarm when over, buttons to log an expense",
+  "asked": "",
+  "theme": false,
+  "build": "subs",
+  "things": ["envelopes of cash", "price tag", "till receipt", "wallet", "fuel gauge", "month calendar strip"],
+  "ideas": [
+    {"name": "Month strip", "body": "a wide deep green field with one thick pale bar", "holds": "bar fill is money spent, a notch is today, so fill past the notch means too fast", "detail": "no coins, no pie", "own": false, "ground": "#0F4A38 #1B6B52 #F2FFF8 #FFD166, over budget #8E1F2B, dark twin #0B3529", "type": "rounded", "rows": "category name and left amount, thin bar, add buttons right", "fit": 5},
+    {"name": "Cash envelopes", "body": "flat envelopes in kraft tones on white", "holds": "each envelope's fill height is what is left in a category", "detail": "no stamps, no texture", "own": true, "ground": "#FFFFFF #C98F4E #8A5A2B #1D1D1F, dark twin #1B1612", "type": "default", "rows": "small envelope mark, name, amount left", "fit": 4},
+    {"name": "Till receipt", "body": "a white receipt with a toothed lower edge on blue", "holds": "lines are categories, the total line is what is left", "detail": "no barcode", "own": true, "ground": "#1D4ED8 #FFFFFF #111827 #FACC15, dark twin #14338F", "type": "default", "rows": "name left, sum right, like a printed line", "fit": 4},
+    {"name": "Quiet ledger", "body": "white card, ink and gray text, one green ring", "holds": "ring is the share spent", "detail": "no color but the ring", "own": false, "ground": "#FFFFFF #1C1C1E #6B7280 #15803D, dark twin #121419", "type": "default", "rows": "name, gray limit, amount right", "fit": 4, "calm": true}
+  ]
+}

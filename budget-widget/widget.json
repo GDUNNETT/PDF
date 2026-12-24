@@ -1,0 +1,19 @@
+{"skill": "e73a1e9e.cd997bb7", "harness": "1.1", 
+  "name": "Бюджет місяця",
+  "prompt": "Хочу збудувати дешборд, на робочий стіл мого айфон. Дешборд має враховувати мої витрати і цілі на місяць. Сповіщати коли я виходжу за межі своїх розрахунків бюджету.",
+  "look": {
+    "level": 3,
+    "style": "Till receipt",
+    "idea": "What is left, and which goal is broken",
+    "hero": "The sum left, on a torn till slip; the ground turns red over budget",
+    "archetype": "number",
+    "palette": "blue, white paper, yellow alarm, red over budget",
+    "type": "default, total 34"
+  },
+  "hosts": [],
+  "location": false,
+  "input": true,
+  "settings": [],
+  "connector": null,
+  "updates": [{"kind": "clock", "origin": "inferred", "every": 1440}]
+}
